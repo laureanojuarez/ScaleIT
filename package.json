@@ -1,0 +1,18 @@
+{
+  "name": "scaleit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run dev --workspaces=scaleit-front"
+  },
+  "workspaces": [
+    "scaleit-front",
+    "scaleit-back"
+  ],
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
