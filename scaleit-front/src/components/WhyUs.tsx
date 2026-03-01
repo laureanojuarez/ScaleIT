@@ -36,32 +36,7 @@ export default function WhyUs() {
             </div>
           </motion.div>
           
-          <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="relative"
-          >
-            <div className="absolute inset-0 bg-linear-to-r from-blue-500/20 to-purple-500/20 blur-3xl rounded-full" />
-            <div className="glass-card rounded-2xl p-2 relative">
-              <img 
-                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000" 
-                alt="Colaboración en equipo" 
-                className="rounded-xl opacity-80 mix-blend-luminosity hover:mix-blend-normal transition-all duration-500"
-              />
-              
-              <div className="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl flex items-center gap-4">
-                <div className="bg-emerald-500/20 p-3 rounded-lg text-emerald-400">
-                  <Zap className="w-8 h-8" />
-                </div>
-                <div>
-                  <div className="text-2xl font-bold">+100</div>
-                  <div className="text-xs text-slate-400 uppercase tracking-widest">Proyectos Entregados</div>
-                </div>
-              </div>
-            </div>
-          </motion.div>
+          
         </div>
       </div>
     </section>
